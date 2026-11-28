@@ -24,13 +24,13 @@ jobs:
           java-version: '21'
 
       - name: Install dependencies
-        run: npm install
+         run: bun install --no-save
 
       - name: Install Capacitor
-        run: npm install --save-dev @capacitor/cli @capacitor/core @capacitor/android
+         run: bun add -d @capacitor/cli@7 @capacitor/core@7 @capacitor/android@7
 
       - name: Build game
-        run: npm run build
+         run: bun run build
 
       - name: Add Android platform
         run: npx cap add android
