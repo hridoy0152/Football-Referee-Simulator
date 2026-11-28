@@ -24,7 +24,7 @@ jobs:
           java-version: '21'
 
       - name: Install dependencies
-        run: npm install
+         run: bun install --no-save
 
       - name: Install Capacitor
         run: npm install --save-dev @capacitor/cli @capacitor/core @capacitor/android
