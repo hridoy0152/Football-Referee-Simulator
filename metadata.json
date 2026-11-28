@@ -1,0 +1,6 @@
+{
+  "name": "ProRef 3D: Football Referee Simulator",
+  "description": "Realistic 3D open-world football referee simulator with FPP/TPP cameras, full 11v11 AI match simulation, stadium selection, career mode, and mobile touch controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
